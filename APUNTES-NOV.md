@@ -541,4 +541,174 @@ Usaremos como unión de frases (link) `AND` o `BUT` usando la siguiente regla:
 Observar el contraste de ideas y el uso de and y but:
 - I'm from Mexico (positivo), **but** now I'm in Colombia (positivo/contraste).
 - I don't like coffee (negativo) **and** I don't like tea (negativo). ->  (No me gusta ni el café ni el té).
-- I don't like coffee (negativo) **but** I love tea (positivo/contraste). -> (No me gusta el café, pero me encanta el té)
+- I don't like coffee (negativo) **but** I love tea (positivo/contraste). -> (No me gusta el café, pero me encanta el té).
+
+
+---
+
+
+## Day 11/30/2026 - Wenesday
+
+### Preposición
+
+Palabra invariable en genero y número que sirve para conectar otras palabras y mostrar la relación entre ellas: lugar, tiempo, movimiento, modo, etc.
+
+**Tipos de preposiciones:**
+
+1. **De lugar (Location):**
+
+- **IN**  →  dentro de (in the box, in Vinaròs).
+- **ON**  →  sobre una superficie (on the table, on the menu, on the wall).
+- **AT**  →  en un punto concreto (at the market, at table 5).
+
+2. **De tiempo (Time):**
+
+- **IN**  →  periodos largos (in the morning, in July).
+- **ON**  →  días y fechas ( on Monday, on Christmas Day).
+- **AT**  →  horas exactas (at 8 a.m,. at night).
+
+3. **De movimiento (Movement):**
+
+- **TO**  →  hacia (go to the market).
+- **INTO**  →  hacia dentro (go into the house).
+- **FROM**  →  desde (from a table).
+
+4. **De medio/modo (Means/Manner):**
+
+- **BY**  →  por medio de (by bike, by car).
+- **WITH**  →  con (with butter, with milk).
+
+**Atención**  →  ON, IN son preposiciones pero pueden funcionar como adverbios:
+
+- Come in  →  ¡Pasa!
+- Put your shoes on  →  Ponte los zapatos.
+
+
+### Vocabulario
+
+| Inglés | Pronunciación figurada (UK) | Traducción |
+| :--- | :--- | :--- |
+| **on** | on | en, sobre |
+| **in** | in | en, dentro de |
+| **spoon** | spuun | cuchara |
+| **tea spoon** | tii spuun | cucharilla (de té) |
+| **soup spoon** | suup spuun | cuchara sopera |
+| **earphones** | íafouns | auriculares |
+| **biscuits** | bísquits | galletas |
+| **tissues** | tíshuuz | pañuelos de papel |
+| **computer** | compiúta | ordenador |
+| **keyboard** | quíibood | teclado |
+| **laptop** | laptóp | ordenador portátil |
+| **pens / pencils** | pens / pénsels | bolígrafos / lápices |
+| **sticky notes** | stíqui nouts | notas adhesivas (pósits) |
+| **notebook** | nóutbuc | cuaderno |
+| **photos** | fóutous | fotos |
+| **bed** | bed | cama |
+| **sofa** | sóufa | sofá |
+| **calendar** | cálenda | calendario |
+| **paper bin** | péipa bin | papelera |
+| **chair** | chea | silla |
+| **desk** | desk | escritorio |
+| **plant** | plaant | planta |
+| **ruler** | rúula | regla |
+| **rubbers** | rábas | gomas de borrar |
+| **books** | bucs | libros |
+| **scissors** | sízas | tijeras |
+
+
+### Present (to have)
+
+Expresa **posesión** y **comer / tomar** (I have a dinner, I have dinner at 8 p.m., I'm having dinner). 
+
+
+#### To have - Presente afirmativo
+
+| To have | Pronunciación (UK) | Castellano |
+|---|---|---|
+| I have | ái jav | yo tengo |
+| You have | iu jav | tú tienes |
+| He has | ji jaz | él tiene |
+| She has | shi jaz | ella tiene |
+| It has | it jaz | ello tiene |
+| We have | ui jav | nosotros tenemos |
+| You have | iu jav | vosotros tenéis |
+| They have | dei jav | ellos tienen |
+
+
+### To have - Presente interrogativo
+
+| To have (interrogativo con auxiliar) | Pronunciación (UK) | Castellano |
+|---|---|---|
+| Do I have? | du ái jav? | ¿tengo yo? |
+| Do you have? | du iu jav? | ¿tienes tú? |
+| Does he have? | das ji jav? | ¿tiene él? |
+| Does she have? | das shi jav? | ¿tiene ella? |
+| Does it have? | das it jav? | ¿tiene ello? |
+| Do we have? | du ui jav? | ¿tenemos nosotros? |
+| Do you have? | du iu jav? | ¿tenéis vosotros? |
+| Do they have? | du dei jav? | ¿tienen ellos? |
+
+La estructura de las preguntas son:
+
+**(Wh..) + do / does + sujeto + verbo?**
+
+
+#### To have - Presente negativo
+
+| To have sin contraer | Pronunciación (UK) | To have contraído | Pronunciación (UK) | Castellano |
+|---|---|---|---|---|
+| I do not have | ái du not jav | I don't have | ái dóunt jav | yo no tengo |
+| You do not have | iu du not jav | You don't have | iu dóunt jav | tú no tienes |
+| He does not have | ji das not jav | He doesn't have | ji dazent jav | él no tiene |
+| She does not have | shi das not jav | She doesn't have | shi dazsent jav | ella no tiene |
+| It does not have | it das not jav | It doesn't have | it dazent jav | ello no tiene |
+| We do not have | ui du not jav | We don't have | ui dóunt jav | nosotros no tenemos |
+| You do not have | iu du not jav | You don't have | iu dóunt jav | vosotros no tenéis |
+| They do not have | dei du not jav | They don't have | dei dóunt jav | ellos no tienen |
+
+
+#### Contestación usando el do / does / don't / doesn't
+
+Para una contestación corta a una pregunta que se uso el auxiliar do / does:
+
+- Yes, I/You/We/they do. Luego continuamos extendiendo más.
+- Yes, He/She/It does. Luego continuamos si procede.
+
+- No, I/You/We/they don't. Luego continuamos extendiendo más.
+- No, He/She/It doesn't. Luego continuamos si procede.
+
+
+
+### Contable, incontable (uso básico).
+
+Explicamos el uso de contables, incontables para un uso simplificado con el to have.
+
+
+#### 1️⃣ Para AFIRMAR (Tengo...)
+
+| Tipo de sustantivo | Regla | Ejemplo | Traducción |
+| :--- | :--- | :--- | :--- |
+| **Singular** | **a / an** + sustantivo | I have **a** pen. | Tengo un bolígrafo. |
+| **Plural** | **some** + sustantivo | I have **some** pens. | Tengo algunos bolígrafos. |
+| **Números** | **número** + sustantivo | I have **three** pens. | Tengo tres bolígrafos. |
+
+(Nota: "Some" también se puede usar en singular con cosas que no se pueden contar: I have some water = Tengo algo de agua).
+
+
+#### 2️⃣ Para NEGAR (No tengo...) y PREGUNTAR (¿Tienes...?)
+
+| Tipo de frase | Singular (a/an) | Plural (some/any) |
+| :--- | :--- | :--- |
+| **Afirmativa (+)** | I have **a** car. | I have **some** cars. |
+| **Negativa (-)** | I **don't** have **a** car. | I **don't** have **any** cars. |
+| **Pregunta (?)** | **Do** you have **a** car? | **Do** you have **any** cars? |
+
+
+#### 💡 Las 3 reglas de oro para recordar:
+
+1. **A / An:** Solo para **1 cosa** (singular). (a pen, an apple)
+
+2. **Some:** Se usa para plurales (o cosas incontables) en frases **afirmativas**. (some pens, some water)
+
+3. **Any:** Se usa para **plurales** (o cosas incontables) en frases negativas y preguntas. (any pens, any water)
+
