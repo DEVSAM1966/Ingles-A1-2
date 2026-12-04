@@ -37,7 +37,7 @@ Podemos añadir un prefijo a un verbo para modificar su sentido.
 
 1. **MIS** →  Verbo + mal
 
-Understand (entender) → **mis** understand (entender mal)
+Understand (entender) → **mis**understand (entender mal)
 
 2. **UN** →  Verbo + deshacer
 

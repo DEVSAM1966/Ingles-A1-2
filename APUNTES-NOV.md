@@ -599,7 +599,7 @@ Palabra invariable en genero y número que sirve para conectar otras palabras y 
 | **computer** | compiúta | ordenador |
 | **keyboard** | quíibood | teclado |
 | **laptop** | laptóp | ordenador portátil |
-| **pens / pencils** | pens / pénsels | bolígrafos / lápices |
+| **pens / pencils** | pens / pénsols | bolígrafos / lápices |
 | **sticky notes** | stíqui nouts | notas adhesivas (pósits) |
 | **notebook** | nóutbuc | cuaderno |
 | **photos** | fóutous | fotos |

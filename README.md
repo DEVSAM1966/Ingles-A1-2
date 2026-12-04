@@ -21,6 +21,7 @@ En este repositorio se recogera todo el matrial de estudio para el estudio de in
 - [Apuntes de Septiembre 2026](APUNTES-SEP.md)
 - [Apuntes de Octubre 2026](APUNTES-OCT.md)
 - [Apuntes de Noviembre 2026](APUNTES-NOV.md)
+- [Apuntes de Diciembre 2026](APUNTES-DIC.md)
 
 
 ### 2. Vocabulario extra
