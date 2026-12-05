@@ -2,7 +2,7 @@
 
 ## Day 12/02/2026 - Wednesday
 
-### Vocabulario
+### Vocabulario vestuario / tiendas
 
 | Inglés | Pronunciación figurada UK | Español |
 | :--- | :--- | :--- |
@@ -59,6 +59,14 @@
 | **then** | den | entonces, luego, después |
 
 
+| Inglés | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- |
+| **put sth on** | put sóm-zin on | ponerse algo (ropa) |
+| **put it on** | put it on | ponérselo |
+| **put them on** | put dem on | ponérselos |
+| **put on the jacket** | put on da yá-kit | ponerse la chaqueta |
+
+
 #### ⚠️ Notas clave
 
 1. ``Remind`` **VS** ``Remenber`` Es pregunta de examen
@@ -84,3 +92,158 @@
 - En UK (Reino Unido) se dice **shops**.
 
 - En USA (Estados Unidos) se dice **stores**.
+
+
+### How much / How many
+
+La diferencia entre How much y How many depende exclusivamente del tipo de sustantivo que estés contando: contable o incontable.
+
+
+#### 1️⃣ How many = ¿Cuántos/as? (Sustantivos CONTABLES)
+
+Se usa para cosas que **se pueden contar una por una y que tienen plural**.
+
+- Estructura: How many + sustantivo en plural + verbo?
+
+
+**Ejemplos:**
+
+- How many apples do you have? (¿Cuántas manzanas tienes?)
+
+- How many pets do you have? (¿Cuántas mascotas tienes?) — ¡Tu frase del ejercicio!
+
+- How many tables are there in the restaurant? (¿Cuántas mesas hay en el restaurante?)
+
+- How many books do you read? (¿Cuántos libros lees?)
+
+
+#### 2️⃣ How much = ¿Cuánto/a? (Sustantivos INCONTABLES)
+
+Se usa para cosas que NO se pueden contar una por una (líquidos, polvo, masa, dinero, tiempo, etc.) o que se miden en unidades (litros, kilos, etc.).
+
+- Estructura: How much + sustantivo incontable + verbo?
+
+
+**Ejemplos:**
+
+- How much water do you drink? (¿Cuánta agua bebes?)
+
+- How much money do you have? (¿Cuánto dinero tienes?)
+
+- How much time do we have? (¿Cuánto tiempo tenemos?)
+
+- How much bread do you want? (¿Cuánto pan quieres?)
+
+
+#### 💰 EL TRUCO DEL DINERO (Muy importante)
+
+Cuando preguntas el precio de algo, siempre se usa How much, aunque el objeto sea contable, porque te refieres al dinero (que es incontable).
+
+    ✅ How much is this t-shirt? (¿Cuánto cuesta esta camiseta?)
+
+    ✅ How much are these shoes? (¿Cuánto cuestan estos zapatos?)
+
+    ❌ How many is this t-shirt? (Incorrecto)
+
+
+#### 📊 Recuadro resumen
+
+| Pregunta | Tipo de sustantivo | Ejemplo | Traducción |
+| :--- | :--- | :--- | :--- |
+| **How many** | **Contables** (plural) | How many **apples**? | ¿Cuántas manzanas? |
+| **How much** | **Incontables** (singular) | How much **water**? | ¿Cuánta agua? |
+| **How much** | **Precio** (dinero) | How much **is** it? | ¿Cuánto cuesta? |
+
+
+#### ✍️ Mini-ejercicio
+
+Elige la opción correcta:
+
+1. How much / How many brothers do you have?
+
+2.  How much / How many sugar do you want in your coffee?
+
+3. How much / How many does this jacket cost?
+
+4. How much / How many cars are in the garage?
+
+5. How much / How many milk is in the fridge?
+
+<details> <summary>Soluciones (haz clic)</summary>
+
+    How many (brothers es contable/plural)
+
+    How much (sugar es incontable)
+
+    How much (pregunta de precio)
+
+    How many (cars es contable/plural)
+
+    How much (milk es incontable)
+
+</details>
+
+
+#### Según el libro, pag. 102
+
+Aquí tienes el recuadro. Como ves, el verbo cambia (is o are) dependiendo de si la prenda está en singular o en plural.
+
+| Inglés | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- |
+| **How much is the coat?** | jau mach iz da cóut? | ¿Cuánto cuesta el abrigo? |
+| **How much is this jumper?** | jau mach iz dis yám-pa? | ¿Cuánto cuesta este jersey? |
+| **How much are the shoes?** | jau mach aa da shuuz? | ¿Cuánto cuestan los zapatos? |
+
+
+**¿Por qué a veces es is y a veces are?**
+
+- Usamos is cuando preguntamos por **una sola prenda** (singular): the coat, this jumper.
+
+- Usamos are cuando preguntamos por **varias prendas** (plural): the shoes.
+
+
+Las respuesta cortas son de este tipo:
+
+| Inglés | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- |
+| **It's five euros** | its faiv íu-rous | Son cinco euros |
+| **It's eighteen dollars** | its éi-tiin dó-las | Son dieciocho dólares |
+| **They're twenty-five pounds** | dea tuén-ti-faiv páunds | Son veinticinco libras |
+
+
+**💡 Notas clave:**
+
+1. **It's vs They're:**
+
+- Usamos **It's** (It is) cuando hablamos de un precio en general o de un solo artículo (It's five euros).
+
+- Usamos **They're** (They are) cuando hablamos de **varios artículos** (ej. The shoes? They're twenty-five pounds).
+
+
+#### Ejemplo visto en clase sobre comprar
+
+| Comprador | Pronunciación UK | Español | Vendedor | Pronunciación UK | Español |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Excuse me?** | eks-kiús mi? | ¿Perdón? / ¿Cómo dice? / Disculpe | **Can I help you?** | can ai jelpiu? | ¿Le puedo ayudar? / ¿Te puedo ayudar? |
+| **Can I try this jacket on?** | can ai trai dis yá-kit on? | ¿Puedo probarme esta chaqueta? | **Yes, of course** | ies, ov coos | Sí, por supuesto / Claro que sí |
+| **Can I try it on?** | can ai trai it on? | ¿Puedo probármelo? / ¿Me lo puedo probar? | |  |  |
+| **Do you have a small size?** | du iu jav a smool saiz? | ¿Tiene una talla pequeña? / ¿Tienes una talla pequeña?  **Yes, we do** | ies, ui du | Sí, (lo) tenemos / Sí, así es |
+|  |  | **No, we don't** | nóu, ui dóunt | No, (no lo) tenemos / No, así no es |
+|  |  | **No, we don't. I'm sorry.** | nóu, ui dóunt. aim só-ri | No, no la tenemos. Lo siento. |
+|  |  | **No, we don't, but we have it in medium.** | nóu, ui dóunt, bat ui jav it in míi-di-um | No, no la tenemos, pero la tenemos en mediana. |
+|  |  | **Yes, here you are** | ies, jía iu aa | Sí, aquí tiene / aquí tienes |
+| **Where's the changing room?** | uéas da chéin-yin ruum? | ¿Dónde está el probador? | **It's over there** | its óu-va dea | Está allí / Está por allí |
+
+
+
+Alternativas al ``Yes, of course`` (para que suenes más natural):
+
+- **Sure!** - shoo (o shua) - ¡Claro! - Más informal.
+
+- **Go ahead!** - góu a-jéd - ¡Adelante! - Para dar permiso.
+
+- **Certainly!** - sóo-ten-li - ¡Por supuesto! - Más formal.
+
+
+---
+
