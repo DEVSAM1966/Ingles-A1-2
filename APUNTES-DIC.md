@@ -93,6 +93,19 @@
 
 - En USA (Estados Unidos) se dice **stores**.
 
+4. Ver la forma de decir ``probar algo``:
+
+- I try on the **shoes** - Me pruebo los zapatos.
+- I try **them** on - Los pruebo.
+
+Aqui sustituimos **shoes** por **them**.
+
+Atención es incorrecto: **I try on them**  La posición del **on** es incorrecto.
+
+5. Otra forma de pedir probar algo, de manera formal:
+
+- Do I like the red jacket?  **Can I try it on?**
+
 
 ### How much / How many
 
@@ -243,6 +256,150 @@ Alternativas al ``Yes, of course`` (para que suenes más natural):
 - **Go ahead!** - góu a-jéd - ¡Adelante! - Para dar permiso.
 
 - **Certainly!** - sóo-ten-li - ¡Por supuesto! - Más formal.
+
+
+---
+
+
+## Day 12/09/2026 - Wednesday
+
+### Vocabulario
+
+| Inglés | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- |
+| **shopping** | shó-pin | compras (ir de compras) |
+| **Where do you shop?** | uéa du iu shop? | ¿Dónde haces la compra? / ¿Dónde compras? |
+| **I shop in the market** | ai shop in da má-kit | Hago la compra en el mercado |
+| **I buy in the market** | ai bai in da má-kit | Compro en el mercado |
+| **What do you buy in shops?** | uót du iu bai in shops? | ¿Qué compras en las tiendas? |
+| **What do you buy online?** | uót du iu bai on-láin? | ¿Qué compras por internet? |
+| **What shops do you like?** | uót shops du iu laik? | ¿Qué tiendas te gustan? |
+| **baker's** | béi-kas | panadería |
+| **butcher's** | bú-chas | carnicería |
+
+
+| Inglés | Grado | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- | :--- |
+| **like** | 0 | laik | gustar |
+| **love** | 000 | lav | encantar / amar |
+| **don't like** | 1 | dóunt laik | no gustar |
+| **hate** | 111 | jéit | odiar |
+| **can't stand** | 11111 | caant stand | no soportar / no aguantar |
+
+En inglés se usa *like / love / hate < el que >**. Ejemplo de las dos normas:
+
+1. **like / love / hate + noum**
+
+- like cat
+- love cat
+- hate cat
+
+2. **like / love / hate + verb (-ing)**
+
+- I **like buying** in the market
+- I **don't love trying** clothes on
+
+
+### Estructura: Think + (that) + Sujeto + Verbo
+
+En inglés, cuando usas think para dar una opinión, la estructura es:
+
+**I think + (that) + sujeto + verbo + complemento**.
+
+
+(La palabra "that" es opcional, normalmente se omite en el habla informal).
+
+Ejemplos:
+
+- I think + computer shops (sujeto) + are (verbo) + great (complemento).
+
+- I think + food shops (sujeto) + are (verbo) + OK (complemento).
+
+| Inglés | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- |
+| **I think computer shops are great** | ai zink com-piú-ta shops aa gréit | Creo que las tiendas de informática son geniales |
+| **I think food shops are OK** | ai zink fuud shops aa óu-kéi | Creo que las tiendas de comida están bien |
+
+
+### La regla: It (singular) vs Them (plural)
+
+Cuando alguien te pregunta **"Do you like...?"** (¿Te gusta/n...?), respondes con un pronombre:
+
+1. Si lo que te preguntan es SINGULAR (o incontable, como water, whisky, coffee):
+
+- Usas IT.
+
+- Do you like water? → I hate it. (La odio / Lo odio).
+
+- Do you like this jacket? → I like it. (Me gusta).
+
+2. Si lo que te preguntan es PLURAL (varias cosas):
+
+- Usas THEM.
+
+- Do you like shoes? → I love them. (Me encantan).
+
+- Do you like computers? → I hate them. (Los odio).
+
+| Expresión en Inglés | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- |
+| **Do you like water?** | du iu laik uó-ta? | ¿Te gusta el agua? |
+| **I hate it** | ai jéit it | Lo/La odio |
+| **I like whisky** | ai laik uís-qui | Me gusta el whisky |
+| **I like them** | ai laik dem | Me gustan (ellos/ellas) |
+
+**"Hate it" (jéit it):**
+
+    Se unen las dos palabras y suenan como "jéi-tit". La "h" de hate es suave (sale aire)
+
+**"It" vs "Them" (¡muy importante!):**
+
+    It = 1 cosa o algo incontable (water, coffee, a jacket).
+
+    Them = 2 o más cosas contables (shoes, apples, computers)
+
+**El truco de la pregunta:**
+
+    Fíjate siempre en cómo te preguntan.
+
+    Do you like it? (¿Te gusta?) → Yes, I like it. (Sí, me gusta).
+
+    Do you like them? (¿Te gustan?) → Yes, I like them. (Sí, me gustan)
+
+**"Them" (dem):**
+
+    La "th" de them es sonora (lengua entre los dientes, como una "d" suave). He puesto "dem" porque es lo más parecido.
+
+    Ojo: No suena como "tem" ni "sem".
+
+Si quieres sonar más natural, en lugar de **"I hate it"**, los británicos a veces usan **"I can't stand it"** (no lo soporto) - **ai caant stan-dit**.
+
+**Alternativas (por si quieres variar):**
+
+- **I hate it** (ai jéi-tit) → Lo odio.
+
+- **I don't like it at all** (ai dóunt lai-kit et ool) → No me gusta nada.
+
+- **I really don't like it** (ai ría-li dóunt lai-kit) → Realmente no me gusta.
+
+| Expresión en Inglés | Pronunciación figurada UK | Español |
+| :--- | :--- | :--- |
+| **I hate it** | ai jéi-tit | Lo odio |
+| **Me too** | míi tuu | Yo también (a mí también) |
+| **I love it too** | ai lav it tuu | A mí también me encanta |
+| **I don't** | ai dóunt | A mí no |
+
+Veamos un ejemplo:
+
+- **I like coffee. What about you?** (Me gusta el café. ¿Y a ti?).
+- **I hate it** (Lo odio).
+- **Not me / I don't** (A mi no).
+
+- **I like pineapple pizza. What about you?** (Me gusta la pizza hawanana. ¿Y a ti?)
+- **I love it too** (A mi también me encanta).
+- **Me too** (A mí también).
+
+**Truco:** Para decir "yo también" en respuesta a un gusto, **"Me too"** es la opción más corta y natural.
 
 
 ---
