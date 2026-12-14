@@ -26,8 +26,10 @@
 | **hoodie** | jú-di | sudadera con capucha |
 | **sweatshirt** | suét-shiit | sudadera |
 | **underwear** | án-da-wea | ropa interior |
+| **sweater** | sué-ter | sueter |
 | **socks** | soks | calcetines |
 | **shoes** | shuuz | zapatos |
+| **rainshoes** | réin-shuuz | botas de agua |
 | **trainers** | tréi-nas | zapatillas deportivas |
 | **boots** | buuts | botas |
 | **high-heeled shoes** | jái-jiild shuuz | zapatos de tacón |
@@ -51,7 +53,7 @@
 | **try sth on** | trai sóm-zin on | probarse algo (ropa) |
 | **try it on** | trai it on | probárselo |
 | **try jacket on** | trai yá-kit on | probarse la chaqueta |
-| **I try on the shoes** | ai trai on da shuuz | Me pruebo los zapatos |
+| **I try on the shoes** | ai trai on de shuuz | Me pruebo los zapatos |
 | **I try them on** | ai trai dem on | Me los pruebo (a ellos) |
 | **small** | smool | pequeño / talla S |
 | **medium** | míi-di-um | mediano / talla M |
@@ -203,9 +205,9 @@ Aquí tienes el recuadro. Como ves, el verbo cambia (is o are) dependiendo de si
 
 | Inglés | Pronunciación figurada UK | Español |
 | :--- | :--- | :--- |
-| **How much is the coat?** | jau mach iz da cóut? | ¿Cuánto cuesta el abrigo? |
+| **How much is the coat?** | jau mach iz de cóut? | ¿Cuánto cuesta el abrigo? |
 | **How much is this jumper?** | jau mach iz dis yám-pa? | ¿Cuánto cuesta este jersey? |
-| **How much are the shoes?** | jau mach aa da shuuz? | ¿Cuánto cuestan los zapatos? |
+| **How much are the shoes?** | jau mach aa de shuuz? | ¿Cuánto cuestan los zapatos? |
 
 
 **¿Por qué a veces es is y a veces are?**
@@ -403,4 +405,137 @@ Veamos un ejemplo:
 
 
 ---
+
+
+
+## Day 12/14/2026 - Monday
+
+### Presente simple
+
+El presente simple es coger el infinitivo, ejemplo: **to love**, y quitamos el **to**.  
+
+#### Forma positiva
+
+- La 3ª persona del singular se la añade una -S (norma general para la mayoria de verbos), ejemplo: He / She / It love**s**.
+
+- Si el verbo acaba en **-ch**, **-sh**, **-ss**, **-x** en la 3ª persona del sigular añadimos **-ES**.
+
+- Si el verbo acaba en **consonante + y** en la 3ª persona del singular **eliminamos la Y** y añadimos **-IES**.
+
+- Con los verbos **TO DO** y **TO GO** son especiales.  La 3ª persona del singular es: **DOES**, **GOES**.
+
+- Dos verbos irregulares como son ** TO HAVE** su forma en presente es: **HAVE** y la 3ª Persona del singular **HAS**;  Para el **TO BE** sería **AM, ARE** y 3ª persona del singular **IS**.
+
+
+| Sujeto | 1 verbo | 2 verbo | 3 verbo | 4 verbo | 5 verbo | 6 verbo | 7 verbo |    
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| I | like | love | work | wash | watch | try | play | 
+| You | like | love | work | wash | watch | try | play |     
+| He | likes | loves | works | washes | watches | tries | plays |     
+| She | likes | loves | works | washes | watches | tries | plays |     
+| It | likes | loves | works | washes | watches | tries | plays |     
+| We | like | love | work | wash | watch | try | play |     
+| You | like | love | work | wash | watch | try | play |     
+| They | like | love | work | wash | watch | try | play |     
+
+
+#### Forma negativa
+
+Emplearemos el auxiliar **DO** (cuanto DO actua como auxiliar no tiene traducción) donde la 3ª persona del singular será **DOES** y para el resto **DO**.  El verbo mantiene la forma del infinitivo sin TO.
+
+- I, You, We, They **DON'T** + VERBO.  El sonido de DON'T es **doun** 
+
+- He, She, It **DOESN'T** + VERBO.  El sonido de DOESN'T es **dasen**
+
+
+#### Forma interrogativa
+
+Para las preguntas usaremos el auxiliar **DO / DOES**, pero delante del sujeto.
+
+- **DO** I, You, We, They + VERBO?  El sonido de DO es **du**
+
+- **DOES** He, She, It + VERBO?  El sonido de DOES es **das**
+
+Por supuesto pueden empezar la frase con What, How, Who, etc.
+
+Ejemplo:
+
+1. I Work on Monday.  -->  I don't work on Friday
+2. She works on Friday  -->  She doesn't on Monday
+3. Does Tania work on Monday?  --> (respuesta corta) Yes, she **does** / No, she **doesn't**.  Podemos continua .....
+
+**La regla para las respuestas cortas es que usemos en la respuesta en mismo auxiliar (positivo o negativo) que aparece en la pregunta.**
+
+
+Recordemos que el TO DO tiene dos funciones:  
+
+1. Como auxiliar, luego no tiene traducción.
+2. Como verbo normal que significa hacer
+3. Para hacer cosas en abstracto se usara **TO DO**, para hacer cosas concretas **TO MAKE**.
+
+Ejemplo:
+
+- Do (aux) you study English?
+- Do (aux) you do (verbo) homework?
+
+Ejercicio de verbos en presente simple:
+
+| **Verbo / 3ª persona singular** | **Pronunciación UK** | **Traducción** |
+|---|---|---|
+| **speak – speaks** | *spiik – spiiks* | hablar – habla |
+| **work – works** | *uork – uorks* | trabajar – trabaja |
+| **leave – leaves** | *liiv – liivs* | irse/dejar – se va/deja |
+| **go – goes** | *gou – gous* | ir – va |
+| **hurry – hurries** | *jari – jaris* | apresurarse – se apresura |
+| **enjoy – enjoys** | *inllói – inllóis* | disfrutar – disfruta |
+| **love – loves** | *lov – lovs* | amar – ama |
+| **think – thinks** | *zink – zinks* | pensar – piensa |
+| **listen – listens** | *lisen – lisens* | escuchar – escucha |
+| **sing – sings** | *sing – sings* | cantar – canta |
+| **teach – teaches** | *tiich – tiichis* | enseñar – enseña |
+| **carry – carries** | *cari – caris* | llevar – lleva |
+| **drive – drives** | *draiv – draivs* | conducir – conduce |
+| **cry – cries** | *crai – crais* | llorar – llora |
+| **like – likes** | *laik – laiks* | gustar – gusta |
+| **do – does** | *duu – das* | hacer – hace |
+
+
+### Uso de HER y HIM
+
+Ambos son **pronombres personales de objeto** (object pronouns) en inglés. Se usan cuando el pronombre **no es el sujeto** de la oración, sino el **objeto** (directo, indirecto o tras preposición).
+
+- **HIM** = "le / lo / él" (masculino)
+
+Se usa para referirse a un hombre o chico cuando NO es el sujeto.
+
+| Uso | Ejemplo | Traducción |
+|---|---|---|
+| Objeto directo | I see him | Lo veo (a él) |
+| Objeto indirecto | I gave him the book | Le di el libro (a él) |
+| Tras preposición | This is for him | Esto es para él |
+| Tras preposición | I'm going with him | Voy con él |
+
+- **HER** = "le / la / ella" (femenino)
+
+Se usa para referirse a una mujer o chica cuando NO es el sujeto.
+
+| Uso | Ejemplo | Traducción |
+|---|---|---|
+| Objeto directo | I see her | La veo (a ella) |
+| Objeto indirecto | I gave her the book | Le di el libro (a ella) |
+| Tras preposición | This is for her | Esto es para ella |
+| Tras preposición | I'm going with her | Voy con ella |
+
+
+### Ejercicio 5A-B página 33
+
+Para la practica de las respuestas cortas y el uso de: like / love / hate / can't stand it /them, vease los ejemplos:
+
+- Do you like coffee? --> Yes, I **do**. I **love it**
+- Do you like cats? --> No, I **don't**. I **can't stand them**
+
+Recoremos el uso de it en singular y them en plural.
+
+---
+
 
